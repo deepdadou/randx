@@ -1,0 +1,22 @@
+{
+  "name": "@mazhu/randx",
+  "version": "1.0.0",
+  "description": "命令行随机数据生成工具",
+  "main": "src/index.js",
+  "bin": {
+    "randx": "src/index.js"
+  },
+  "keywords": [
+    "random",
+    "cli",
+    "uuid",
+    "password",
+    "generator"
+  ],
+  "author": "Mike Wang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepdadou/randx.git"
+  }
+}
